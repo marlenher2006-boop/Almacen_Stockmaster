@@ -1,0 +1,65 @@
+{% extends 'base.html' %}
+
+{% block contenido %}
+
+<h1 class="mb-4">
+    Bienvenido a StockMaster
+</h1>
+
+<p class="lead">
+    Sistema de Gestión de Inventario
+</p>
+
+<div class="row mt-4">
+
+    <div class="col-md-4">
+
+        <div class="card text-center shadow">
+
+            <div class="card-body">
+
+                <h3>{{ total_productos }}</h3>
+
+                <p>Total Productos</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="col-md-4">
+
+        <div class="card text-center shadow">
+
+            <div class="card-body">
+
+                <h3>{{ total_categorias }}</h3>
+
+                <p>Categorías</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="col-md-4">
+
+        <div class="card text-center shadow">
+
+            <div class="card-body">
+
+                <h3>{{ total_proveedores }}</h3>
+
+                <p>Proveedores</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

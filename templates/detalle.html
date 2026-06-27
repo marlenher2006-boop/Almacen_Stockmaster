@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+
+{% block contenido %}
+
+<h2>Detalle del Producto</h2>
+
+<div class="card shadow">
+
+    <div class="card-body">
+
+        <h3>{{ producto.nombre }}</h3>
+
+        <hr>
+
+        <p><strong>Precio:</strong> ${{ producto.precio }}</p>
+
+        <p><strong>Stock:</strong> {{ producto.stock }}</p>
+
+        <p><strong>Categoría:</strong> {{ categoria.nombre }}</p>
+
+        <p><strong>Proveedor:</strong> {{ proveedor.nombre }}</p>
+
+        <p><strong>Contacto:</strong> {{ proveedor.contacto }}</p>
+
+        <a href="/productos" class="btn btn-secondary">
+            Volver
+        </a>
+
+    </div>
+
+</div>
+
+{% endblock %}
